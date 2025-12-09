@@ -150,5 +150,3 @@ Obrigado por existir na minha vida.
 Obrigado por ser meu amor.
 
 — *Lucas Gabriel* 💗✨
-
-É só pedir!
